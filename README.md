@@ -35,28 +35,13 @@ I build scalable, maintainable mobile products and help engineering teams turn c
 
 ## 🚀 Featured Projects
 
-<a href="https://chromewebstore.google.com/detail/markspace/hchbjfgdblmjefgmemealomnbmpnleoa">
-  <img src="https://lh3.googleusercontent.com/9DlGqsOEQOJSoNMfcGPcc7b_yHYCeg0IpMbo_7cGl1LVbKRvVqEa_4YgATr2ut8Q68oU5dL-NmxCIXbbwJj_VG6HSks=s128" width="96" height="96" alt="MarkSpace logo" />
-</a>
+<img src="https://raw.githubusercontent.com/Eng-MahmoudBasuony/MarkSpace-Guide/main/docs/assets/markspace.png" width="96" height="96" alt="MarkSpace logo" />
 
 ### MarkSpace — Free Chrome Extension
 
-A free browser extension I built to organize bookmarks and personalize the new-tab experience, with Arabic and English support.
+A local-first visual workspace for your bookmarks, tabs and daily links.
 
-- Organize bookmarks, folders, and quick-access links.
-- Customize backgrounds, themes, and workspace preferences.
-- Sync bookmarks and settings across devices through Google Drive, including additions, edits, and deletions.
-- Use locally without signing in, with optional cloud sync.
-
-**Built with:** TypeScript · React · WXT · Chrome Extensions Manifest V3 · Zustand · Google Drive API
-
-**Testing:** Vitest · Playwright
-
-**Sync engine:** Integrates Floccus’s open-source bookmark reconciliation algorithm, with a dedicated layer for MarkSpace backgrounds and settings.
-
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_Free-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/markspace/hchbjfgdblmjefgmemealomnbmpnleoa)
-
-[**User guide / دليل الاستخدام**](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/)
+[Illustrated guide](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/en.html)
 
 ---
 
@@ -120,3 +105,4 @@ I'm open to senior mobile engineering, technical leadership, open-source collabo
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mbasuony94)
 
 </div>
+

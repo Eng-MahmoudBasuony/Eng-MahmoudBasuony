@@ -105,4 +105,3 @@ I'm open to senior mobile engineering, technical leadership, open-source collabo
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mbasuony94)
 
 </div>
-

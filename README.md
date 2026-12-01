@@ -56,7 +56,7 @@ A free browser extension I built to organize bookmarks and personalize the new-t
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_Free-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/markspace/hchbjfgdblmjefgmemealomnbmpnleoa)
 
-[**User guide / دليل الاستخدام**](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/) · [**Backgrounds & Pexels setup**](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/en.html#backgrounds) · [**Public documentation**](https://github.com/Eng-MahmoudBasuony/MarkSpace-Guide)
+[**User guide / دليل الاستخدام**](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/)
 
 ---
 

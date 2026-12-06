@@ -41,7 +41,7 @@ I build scalable, maintainable mobile products and help engineering teams turn c
 
 A local-first visual workspace for your bookmarks, tabs and daily links.
 
-[Illustrated guide](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/en.html)
+[Illustrated guide](https://eng-mahmoudbasuony.github.io/MarkSpace-Guide/en.html) · [Release notes](https://github.com/Eng-MahmoudBasuony/MarkSpace-Guide/blob/main/releases/README.md)
 
 ---
 
